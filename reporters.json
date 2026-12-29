@@ -1,0 +1,2 @@
+{"username":"rep_a","sessionid":"...","csrftoken":"...","ds_user_id":"123","mid":"...","device_id":"android-1f3c","proxy":"http://u:p@1.2.3.4:8080","ua":"...optional..."}
+{"username":"rep_b","sessionid":"...","csrftoken":"...","ds_user_id":"456","device_id":"android-9a2b","proxy":"socks5://u:p@5.6.7.8:1080"}
